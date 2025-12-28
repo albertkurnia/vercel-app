@@ -1,0 +1,131 @@
+.photo-preview {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.photo-preview h2 {
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 1.3rem;
+}
+
+.preview-container {
+  position: relative;
+  background: #000;
+  border-radius: 10px;
+  overflow: hidden;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-photo {
+  max-width: 100%;
+  max-height: 600px;
+  display: block;
+  object-fit: contain;
+}
+
+.timestamp-overlay {
+  position: absolute;
+  cursor: move;
+  z-index: 10;
+  min-width: 150px;
+  max-width: 600px;
+}
+
+.timestamp-handle {
+  cursor: move;
+  user-select: none;
+}
+
+.timestamp-content {
+  background: transparent;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 6px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8), 
+               0 0 8px rgba(0, 0, 0, 0.5),
+               -1px -1px 2px rgba(0, 0, 0, 0.8);
+  min-width: 150px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  text-align: right;
+  /* Font will be set via inline style */
+}
+
+.resize-handle {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 20px;
+  height: 20px;
+  cursor: nwse-resize;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 4px 0 0 0;
+}
+
+.resize-handle:hover {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.timestamp-date {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  color: white;
+}
+
+.timestamp-address {
+  font-size: 0.85rem;
+  color: white;
+}
+
+.timestamp-coordinates {
+  font-size: 0.8rem;
+  color: white;
+  opacity: 0.9;
+  /* font-family will inherit from parent timestamp-content */
+  margin-top: 4px;
+}
+
+
+.preview-actions {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.download-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.download-btn:hover {
+  background: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+}
+
+.preview-instructions {
+  margin-top: 15px;
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+}
+
